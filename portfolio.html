@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Portfolio Section</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2b2bee",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101022",
+                        "card-dark": "#16162a", 
+                        "card-light": "#ffffff",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar for better aesthetics */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #101022; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #2b2bee; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #1a1ad6; 
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased text-slate-900 dark:text-white min-h-screen flex flex-col selection:bg-primary selection:text-white overflow-x-hidden">
+<!-- Main Container -->
+<main class="layout-container flex flex-col items-center py-12 px-4 sm:px-6 lg:px-8 grow">
+<!-- Header Section -->
+<div class="max-w-4xl w-full text-center mb-10">
+<h2 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-4 text-slate-900 dark:text-white">
+                Selected Works
+            </h2>
+<p class="text-lg text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">
+                Showcasing expertise in React, Laravel, WordPress, and modern web development. Building scalable solutions with clean code.
+            </p>
+</div>
+<!-- Filter Chips -->
+<div class="w-full flex justify-center mb-12">
+<div class="flex flex-wrap gap-3 justify-center">
+<button class="flex h-10 items-center justify-center rounded-full bg-primary px-6 text-sm font-bold text-white shadow-lg shadow-primary/25 transition-transform hover:scale-105">
+                    All Projects
+                </button>
+<button class="flex h-10 items-center justify-center rounded-full bg-white dark:bg-[#1e1e2e] px-6 text-sm font-medium text-slate-600 dark:text-slate-300 ring-1 ring-slate-200 dark:ring-slate-700 hover:bg-slate-50 dark:hover:bg-[#252538] transition-all hover:ring-primary/50">
+                    Frontend
+                </button>
+<button class="flex h-10 items-center justify-center rounded-full bg-white dark:bg-[#1e1e2e] px-6 text-sm font-medium text-slate-600 dark:text-slate-300 ring-1 ring-slate-200 dark:ring-slate-700 hover:bg-slate-50 dark:hover:bg-[#252538] transition-all hover:ring-primary/50">
+                    Backend
+                </button>
+<button class="flex h-10 items-center justify-center rounded-full bg-white dark:bg-[#1e1e2e] px-6 text-sm font-medium text-slate-600 dark:text-slate-300 ring-1 ring-slate-200 dark:ring-slate-700 hover:bg-slate-50 dark:hover:bg-[#252538] transition-all hover:ring-primary/50">
+                    WordPress
+                </button>
+<button class="flex h-10 items-center justify-center rounded-full bg-white dark:bg-[#1e1e2e] px-6 text-sm font-medium text-slate-600 dark:text-slate-300 ring-1 ring-slate-200 dark:ring-slate-700 hover:bg-slate-50 dark:hover:bg-[#252538] transition-all hover:ring-primary/50">
+                    Laravel
+                </button>
+</div>
+</div>
+<!-- Projects Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 w-full max-w-7xl px-2">
+<!-- Card 1 -->
+<div class="group relative flex flex-col overflow-hidden rounded-2xl bg-card-light dark:bg-card-dark ring-1 ring-slate-200 dark:ring-white/10 transition-all duration-300 hover:ring-primary hover:shadow-[0_0_20px_rgba(43,43,238,0.15)] hover:-translate-y-1">
+<!-- Image Container -->
+<div class="relative w-full aspect-video overflow-hidden bg-slate-100 dark:bg-slate-800">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Dashboard interface showing analytics charts" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB9BnJF2y4JRB8U45VlYCrNjfZwzH94mftWCYZDHyRWmIuQ4uCOYo7AHoOFCTna7rfqZSdvHpwKriJHNOs5NW_8yiZKFfEjln04s4zUnK1uhKR6CbPdywiNkkTU5b5bzSrP2QlbG9pdlc8916JAxKORR-9FtZ33uIILxk7GbHKtaK49fDHsn6ROm9HOY-jMYcZO2Uh8rejVmtTvHVNVQ6PkLuiXYLLinBqul9icKFFhBptdTvXlIDxg20nJlhiH1wcvWxlmmIKIj8s");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-60"></div>
+<div class="absolute bottom-3 left-3 flex gap-2">
+<span class="inline-flex items-center rounded-md bg-black/50 backdrop-blur-sm px-2 py-1 text-xs font-medium text-white ring-1 ring-white/20">React</span>
+<span class="inline-flex items-center rounded-md bg-black/50 backdrop-blur-sm px-2 py-1 text-xs font-medium text-white ring-1 ring-white/20">Tailwind</span>
+</div>
+</div>
+<!-- Content -->
+<div class="flex flex-col flex-1 p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-primary transition-colors">E-Commerce Dashboard</h3>
+</div>
+<p class="text-sm text-slate-600 dark:text-slate-400 mb-6 line-clamp-2">
+                        Full-featured analytics for retailers featuring real-time data visualization, inventory tracking, and sales reporting.
+                    </p>
+<div class="mt-auto flex gap-3 pt-4 border-t border-slate-100 dark:border-white/5">
+<a class="flex-1 flex items-center justify-center gap-2 rounded-lg bg-primary/10 hover:bg-primary hover:text-white py-2.5 text-sm font-semibold text-primary transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+                            Demo
+                        </a>
+<a class="flex-1 flex items-center justify-center gap-2 rounded-lg bg-slate-100 dark:bg-white/5 hover:bg-slate-200 dark:hover:bg-white/10 py-2.5 text-sm font-semibold text-slate-700 dark:text-slate-300 transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[18px]">code</span>
+                            Code
+                        </a>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group relative flex flex-col overflow-hidden rounded-2xl bg-card-light dark:bg-card-dark ring-1 ring-slate-200 dark:ring-white/10 transition-all duration-300 hover:ring-primary hover:shadow-[0_0_20px_rgba(43,43,238,0.15)] hover:-translate-y-1">
+<div class="relative w-full aspect-video overflow-hidden bg-slate-100 dark:bg-slate-800">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Minimal corporate website layout on laptop" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCwNqqLISdsMf-szjAi7yTtnKaZbAHFWwQiH3j7lLkI9i2AKHZpZ7YM_e7ID33OcdDw1F3lXkJ-W_Ev08u9hEa-vNOvhPjf6zCGNTWhBuKDTRTIc1-x7ZyzEqaWm3KjI3Rmu5CHBpm3DW_y_IaD0jM3AQj6YTHoX_33EhHv5aYx1TtaCFmypaiKRBPIaHnxpJiCGMzW3Wa7JPODA1rIJv9amPdXgeKrPwi46yq7I75K1J40fHRjA5frvt4HYp_eYAoOyse2nHraLgA");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-60"></div>
+<div class="absolute bottom-3 left-3 flex gap-2">
+<span class="inline-flex items-center rounded-md bg-black/50 backdrop-blur-sm px-2 py-1 text-xs font-medium text-white ring-1 ring-white/20">WordPress</span>
+<span class="inline-flex items-center rounded-md bg-black/50 backdrop-blur-sm px-2 py-1 text-xs font-medium text-white ring-1 ring-white/20">PHP</span>
+</div>
+</div>
+<div class="flex flex-col flex-1 p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-primary transition-colors">Corporate WP Theme</h3>
+</div>
+<p class="text-sm text-slate-600 dark:text-slate-400 mb-6 line-clamp-2">
+                        Custom theme development with Advanced Custom Fields (ACF) integration and block editor support.
+                    </p>
+<div class="mt-auto flex gap-3 pt-4 border-t border-slate-100 dark:border-white/5">
+<a class="flex-1 flex items-center justify-center gap-2 rounded-lg bg-primary/10 hover:bg-primary hover:text-white py-2.5 text-sm font-semibold text-primary transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+                            Demo
+                        </a>
+<a class="flex-1 flex items-center justify-center gap-2 rounded-lg bg-slate-100 dark:bg-white/5 hover:bg-slate-200 dark:hover:bg-white/10 py-2.5 text-sm font-semibold text-slate-700 dark:text-slate-300 transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[18px]">code</span>
+                            Code
+                        </a>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group relative flex flex-col overflow-hidden rounded-2xl bg-card-light dark:bg-card-dark ring-1 ring-slate-200 dark:ring-white/10 transition-all duration-300 hover:ring-primary hover:shadow-[0_0_20px_rgba(43,43,238,0.15)] hover:-translate-y-1">
+<div class="relative w-full aspect-video overflow-hidden bg-slate-100 dark:bg-slate-800">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Code editor showing backend code structure" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBQuf_ZgB6PDZsljKHNYW8s3mo3IeolCfZ3epGPfyTuQKydvCVzYYKuoCXPwf5-x580KMJMbTEyhwaQsNI2tB8WUXZ4yUKsd2V1g5TaGskDL2fHMs-qbxa-EUvWOyoOUwjAp8Qh-fvLeN5DOvzlsc1ymEuRtnxYQH-qDyT3zRArrxl5CN-wODHQMPR3JNSKOZhtzO2RH-ugfvmIJIcNnmnNb8BCyolwU2GSgKrWUwLuUTU5ClPE381ShtuQKwyOgQA24LCXBBjcrBQ");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-60"></div>
+<div class="absolute bottom-3 left-3 flex gap-2">
+<span class="inline-flex items-center rounded-md bg-black/50 backdrop-blur-sm px-2 py-1 text-xs font-medium text-white ring-1 ring-white/20">Laravel</span>
+<span class="inline-flex items-center rounded-md bg-black/50 backdrop-blur-sm px-2 py-1 text-xs font-medium text-white ring-1 ring-white/20">MySQL</span>
+</div>
+</div>
+<div class="flex flex-col flex-1 p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-primary transition-colors">SaaS API Integration</h3>
+</div>
+<p class="text-sm text-slate-600 dark:text-slate-400 mb-6 line-clamp-2">
+                        Robust backend architecture handling 10k+ requests/day. Secure RESTful API design with rate limiting.
+                    </p>
+<div class="mt-auto flex gap-3 pt-4 border-t border-slate-100 dark:border-white/5">
+<a class="flex-1 flex items-center justify-center gap-2 rounded-lg bg-primary/10 hover:bg-primary hover:text-white py-2.5 text-sm font-semibold text-primary transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+                            Demo
+                        </a>
+<a class="flex-1 flex items-center justify-center gap-2 rounded-lg bg-slate-100 dark:bg-white/5 hover:bg-slate-200 dark:hover:bg-white/10 py-2.5 text-sm font-semibold text-slate-700 dark:text-slate-300 transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[18px]">code</span>
+                            Code
+                        </a>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="group relative flex flex-col overflow-hidden rounded-2xl bg-card-light dark:bg-card-dark ring-1 ring-slate-200 dark:ring-white/10 transition-all duration-300 hover:ring-primary hover:shadow-[0_0_20px_rgba(43,43,238,0.15)] hover:-translate-y-1">
+<div class="relative w-full aspect-video overflow-hidden bg-slate-100 dark:bg-slate-800">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Mobile app interface on a smartphone screen" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAGVYoPOzCCS5q5poF-tzzj_xfLkwIHm3-YgajD1Eqifdh5rFlgCLhmZl8f0gJbaPCwq6UOSkM2lGWHVU6Z-aInbDIWmF3u_gGnEJikjno0l9f93Aaflafpc8-9h6nc218Icvz73lyQs848rJ87mRdXuqYaqfkmOp4BWhF9c1tDUyKnvixwo6_5ClJvBSpNaIIleIGWD8RddUcz0FaxUmEvGHInEatC7Ps0Z9ipcSVAiPinIbZQWrJU64X1t2Ov5UwntD4eecWS-tQ");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-60"></div>
+<div class="absolute bottom-3 left-3 flex gap-2">
+<span class="inline-flex items-center rounded-md bg-black/50 backdrop-blur-sm px-2 py-1 text-xs font-medium text-white ring-1 ring-white/20">React</span>
+<span class="inline-flex items-center rounded-md bg-black/50 backdrop-blur-sm px-2 py-1 text-xs font-medium text-white ring-1 ring-white/20">Firebase</span>
+</div>
+</div>
+<div class="flex flex-col flex-1 p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-primary transition-colors">Social Media App</h3>
+</div>
+<p class="text-sm text-slate-600 dark:text-slate-400 mb-6 line-clamp-2">
+                        Real-time chat and feed application with user authentication, media upload, and live notifications.
+                    </p>
+<div class="mt-auto flex gap-3 pt-4 border-t border-slate-100 dark:border-white/5">
+<a class="flex-1 flex items-center justify-center gap-2 rounded-lg bg-primary/10 hover:bg-primary hover:text-white py-2.5 text-sm font-semibold text-primary transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+                            Demo
+                        </a>
+<a class="flex-1 flex items-center justify-center gap-2 rounded-lg bg-slate-100 dark:bg-white/5 hover:bg-slate-200 dark:hover:bg-white/10 py-2.5 text-sm font-semibold text-slate-700 dark:text-slate-300 transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[18px]">code</span>
+                            Code
+                        </a>
+</div>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="group relative flex flex-col overflow-hidden rounded-2xl bg-card-light dark:bg-card-dark ring-1 ring-slate-200 dark:ring-white/10 transition-all duration-300 hover:ring-primary hover:shadow-[0_0_20px_rgba(43,43,238,0.15)] hover:-translate-y-1">
+<div class="relative w-full aspect-video overflow-hidden bg-slate-100 dark:bg-slate-800">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Clean minimalist website design portfolio" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDyLuPPqJ3lY6_v08JNitR2qYa_eFSoX1LludK79tqr9xMhtu1ATAVEQ-eE4-ea3rI8vP1PDeDUIWzcQeMMTHy0641ONgDEr_G3k92tXDzjKMyq1McH1LwzvzSgEe1r2tYnGG-KZpcwhTa6abT-Afh1LAt4QKay7aKWezShBmh5xq41xmAKPXRFSvOwDVGR2PgBRNr7E-Sovx9BIMIDYCGRF-XwsaULUaJxp-qQ_bf-4PfG3I7Xti1YYSZPyZwZFfYPEE34aCcdMIg");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-60"></div>
+<div class="absolute bottom-3 left-3 flex gap-2">
+<span class="inline-flex items-center rounded-md bg-black/50 backdrop-blur-sm px-2 py-1 text-xs font-medium text-white ring-1 ring-white/20">HTML/CSS</span>
+<span class="inline-flex items-center rounded-md bg-black/50 backdrop-blur-sm px-2 py-1 text-xs font-medium text-white ring-1 ring-white/20">JS</span>
+</div>
+</div>
+<div class="flex flex-col flex-1 p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-primary transition-colors">Portfolio V1</h3>
+</div>
+<p class="text-sm text-slate-600 dark:text-slate-400 mb-6 line-clamp-2">
+                        A minimalist personal site built with vanilla technologies, focusing on performance and accessibility.
+                    </p>
+<div class="mt-auto flex gap-3 pt-4 border-t border-slate-100 dark:border-white/5">
+<a class="flex-1 flex items-center justify-center gap-2 rounded-lg bg-primary/10 hover:bg-primary hover:text-white py-2.5 text-sm font-semibold text-primary transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+                            Demo
+                        </a>
+<a class="flex-1 flex items-center justify-center gap-2 rounded-lg bg-slate-100 dark:bg-white/5 hover:bg-slate-200 dark:hover:bg-white/10 py-2.5 text-sm font-semibold text-slate-700 dark:text-slate-300 transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[18px]">code</span>
+                            Code
+                        </a>
+</div>
+</div>
+</div>
+<!-- Card 6 -->
+<div class="group relative flex flex-col overflow-hidden rounded-2xl bg-card-light dark:bg-card-dark ring-1 ring-slate-200 dark:ring-white/10 transition-all duration-300 hover:ring-primary hover:shadow-[0_0_20px_rgba(43,43,238,0.15)] hover:-translate-y-1">
+<div class="relative w-full aspect-video overflow-hidden bg-slate-100 dark:bg-slate-800">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Kanban board application interface" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB1_Z1Jcx1g16R1lLyW5vN0XsAzY6qcRM7pchCVKe2wO_7gI-8xguXLQM5kOTWEr3fN8uPbQbEgyIxw-2DQ0xOubTJaWDVMoGptMGN2aekpTtBXxebfkvt-DfMpDrqJT8XK2ybYxn7kHVdyc8wDbU5-0kFpAYmyRFOGZe7VeYV_jPTDu-LHETut-DJKvk0GXbh06PfAo5uCf49yMfYCEAvunEN4AjmQVd0SVCrNB2rFTMvV4ZWZlQ5lJAT2xul7_2DyYe2FDAA04NY");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-60"></div>
+<div class="absolute bottom-3 left-3 flex gap-2">
+<span class="inline-flex items-center rounded-md bg-black/50 backdrop-blur-sm px-2 py-1 text-xs font-medium text-white ring-1 ring-white/20">Vue.js</span>
+<span class="inline-flex items-center rounded-md bg-black/50 backdrop-blur-sm px-2 py-1 text-xs font-medium text-white ring-1 ring-white/20">Node.js</span>
+</div>
+</div>
+<div class="flex flex-col flex-1 p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-primary transition-colors">Task Manager</h3>
+</div>
+<p class="text-sm text-slate-600 dark:text-slate-400 mb-6 line-clamp-2">
+                        Productivity tool for agile teams featuring drag-and-drop kanban boards and collaborative editing.
+                    </p>
+<div class="mt-auto flex gap-3 pt-4 border-t border-slate-100 dark:border-white/5">
+<a class="flex-1 flex items-center justify-center gap-2 rounded-lg bg-primary/10 hover:bg-primary hover:text-white py-2.5 text-sm font-semibold text-primary transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+                            Demo
+                        </a>
+<a class="flex-1 flex items-center justify-center gap-2 rounded-lg bg-slate-100 dark:bg-white/5 hover:bg-slate-200 dark:hover:bg-white/10 py-2.5 text-sm font-semibold text-slate-700 dark:text-slate-300 transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[18px]">code</span>
+                            Code
+                        </a>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer / Load More -->
+<div class="mt-16 flex justify-center pb-10">
+<button class="flex items-center justify-center gap-3 h-14 px-8 rounded-xl bg-primary hover:bg-primary/90 text-white font-bold text-lg tracking-wide shadow-xl shadow-primary/20 transition-all hover:scale-105 active:scale-95">
+<span class="material-symbols-outlined">terminal</span>
+<span>View More on GitHub</span>
+</button>
+</div>
+</main>
+</body></html>
